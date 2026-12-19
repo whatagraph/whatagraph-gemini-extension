@@ -1,7 +1,6 @@
 ---
 name: live-report
 description: 'Turn an answer into a live Whatagraph report or dashboard that refreshes its numbers every time someone opens it, and share it by link when asked. Use when the user wants a dashboard, a report to send a client or a boss, a link to share, "make this live", "can I share this", "build a dashboard from this", "send this to the client". Offer it at the end of any analysis with two or more charts.'
-argument-hint: "[what to turn into a report, optional]"
 ---
 
 # Live report from an answer

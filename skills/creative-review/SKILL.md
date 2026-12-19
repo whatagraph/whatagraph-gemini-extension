@@ -1,7 +1,6 @@
 ---
 name: creative-review
 description: 'Review ad creatives on Meta, Google, TikTok, LinkedIn and other channels by looking at the actual images next to their results: winners, losers, what the best ones share, fatigue, and ads that take most of an ad set''s budget. Use for "which ads are working", "creative fatigue", "which creatives to rotate", "why is this ad set spending on one ad", "creative analysis".'
-argument-hint: "[client, channel or campaign, optional]"
 ---
 
 # Creative review

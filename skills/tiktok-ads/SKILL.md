@@ -1,7 +1,6 @@
 ---
 name: tiktok-ads
 description: 'TikTok Ads on Whatagraph: spend, results and cost per result by campaign, ad group and ad, website purchases and ROAS, video views and frequency, Smart+ and GMV Max. Use for any TikTok Ads question, such as "how is TikTok doing", "TikTok CPA", "which TikTok ads work", "TikTok purchases".'
-argument-hint: "[account or question, optional]"
 ---
 
 # TikTok Ads

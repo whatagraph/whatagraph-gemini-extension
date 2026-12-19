@@ -1,7 +1,6 @@
 ---
 name: google-analytics
 description: 'Google Analytics 4 on Whatagraph: sessions and users by channel group, source/medium and campaign, landing pages, key events and conversion rates, revenue, and Google Ads cost inside GA4. Use for any GA4 or website question, such as "how is website traffic", "which channel brings conversions", "landing page conversion rate", "why does GA4 show fewer conversions than the ads".'
-argument-hint: "[property or question, optional]"
 ---
 
 # Google Analytics 4

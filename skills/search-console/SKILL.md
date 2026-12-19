@@ -1,7 +1,6 @@
 ---
 name: search-console
 description: 'Google Search Console on Whatagraph: organic clicks, impressions, CTR and position by query, page, country and device, brand vs non-brand, pages and queries losing traffic, and quick-win keywords. Use for SEO and organic search questions, such as "how is organic search", "which pages lost traffic", "what do people search to find us", "SEO quick wins".'
-argument-hint: "[site or question, optional]"
 ---
 
 # Google Search Console

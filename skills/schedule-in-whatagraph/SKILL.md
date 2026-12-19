@@ -1,7 +1,6 @@
 ---
 name: schedule-in-whatagraph
 description: 'Run a check or report on a schedule inside Whatagraph, so it keeps going when this session is closed: a Whatagraph IQ agent runs the daily check, pacing or weekly summary at a set time and the results wait in Whatagraph. Use for "run this every morning", "check this every Monday", "schedule this", "send me this weekly", "keep an eye on this", "alert me when".'
-argument-hint: "[what to run and when, optional]"
 ---
 
 # Run it on a schedule in Whatagraph

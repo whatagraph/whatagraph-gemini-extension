@@ -1,7 +1,6 @@
 ---
 name: tracking-check
 description: 'Can the conversion numbers be trusted? Compares what each ad platform reports with GA4 and with the store or CRM, finds days of spend with zero results, implausible costs per result and missing UTMs, and gives a verdict. Use for "tracking check", "is my tracking broken", "the numbers don''t match", "why does Meta show more conversions than GA4", "conversions dropped to zero", before trusting any optimisation advice.'
-argument-hint: "[client or date range, optional]"
 ---
 
 # Tracking check

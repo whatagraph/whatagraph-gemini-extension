@@ -1,7 +1,6 @@
 ---
 name: daily-check
 description: 'Morning check of every client''s ad accounts: yesterday against the recent average, spend moving without results, campaigns that stopped delivering, cost per result outside range, and possible tracking breaks. Safe to run as a scheduled task. Use for "daily check", "morning check", "anything wrong with our ads today", "what needs attention".'
-argument-hint: "[client or channel, optional]"
 ---
 
 # Daily check

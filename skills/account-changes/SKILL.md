@@ -1,7 +1,6 @@
 ---
 name: account-changes
 description: 'What changed in the ad accounts: campaigns, ad sets, ad groups and ads that started, stopped or moved spend sharply, by client, ranked by how much spend is at stake. Use for "what changed in our campaigns", "what did the team launch or pause", "new campaigns this week", "spend shifts", "change log".'
-argument-hint: "[client, channel or period, optional]"
 ---
 
 # Account changes

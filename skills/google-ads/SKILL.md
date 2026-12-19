@@ -1,7 +1,6 @@
 ---
 name: google-ads
 description: 'Google Ads on Whatagraph: which report type answers which question, the cost and conversion fields to trust, impression share lost to budget or rank, Performance Max, search terms, conversion actions, locations and schedules. Use for any Google Ads question, such as "how is Google Ads doing", "why did CPA go up on Google", "are we limited by budget", "PMax performance", "which conversion actions count".'
-argument-hint: "[account or question, optional]"
 ---
 
 # Google Ads

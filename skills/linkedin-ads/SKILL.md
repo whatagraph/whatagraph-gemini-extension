@@ -1,7 +1,6 @@
 ---
 name: linkedin-ads
 description: 'LinkedIn Ads on Whatagraph: spend, Lead Gen Form leads and cost per lead, website conversions, campaign groups, objectives and reach, with the right field for each. Use for any LinkedIn Ads question, such as "how is LinkedIn doing", "cost per lead on LinkedIn", "are LinkedIn leads any good", "LinkedIn vs Google for B2B".'
-argument-hint: "[account or question, optional]"
 ---
 
 # LinkedIn Ads

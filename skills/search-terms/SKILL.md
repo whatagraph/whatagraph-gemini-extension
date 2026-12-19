@@ -1,7 +1,6 @@
 ---
 name: search-terms
 description: 'Review Google Ads and Microsoft Ads search terms: wasted spend on terms that never convert, recurring words to exclude, terms that don''t fit the audience, new keyword ideas, and conflicts with existing keywords. Use for "search terms", "negative keywords", "wasted spend on search", "what are people searching", "keyword ideas".'
-argument-hint: "[client or account, optional]"
 ---
 
 # Search terms

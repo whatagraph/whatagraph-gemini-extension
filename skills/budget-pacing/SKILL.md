@@ -1,7 +1,6 @@
 ---
 name: budget-pacing
 description: 'Budget pacing across clients, channels and campaigns: spend to date against plan, projected month-end or flight-end spend, and the daily spend needed to land on budget. Works with monthly budgets and lifetime budgets with flight dates. Use for "budget pacing", "are we on track with spend", "will we overspend", "underspending", "how much can we spend per day".'
-argument-hint: "[client or account, optional]"
 ---
 
 # Budget pacing

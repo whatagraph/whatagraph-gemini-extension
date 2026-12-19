@@ -1,7 +1,6 @@
 ---
 name: weekly-report
 description: 'Weekly or monthly performance summary for a client across every channel: spend, results and efficiency against the previous period and last year, what drove the change, wins, watchouts and next steps, in the same structure every time. Use for "weekly report", "monthly summary", "how did we do last week", "write the client update", "performance recap", "how did Google Ads do last month", "how are we doing", "compare our channels".'
-argument-hint: "[client and period, optional]"
 ---
 
 # Weekly report

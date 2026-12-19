@@ -1,7 +1,6 @@
 ---
 name: microsoft-ads
 description: 'Microsoft Advertising (Bing Ads) on Whatagraph: campaign, keyword and search term performance, conversions and ROAS, impression share lost to budget or rank, and comparison with Google Ads. Use for any Microsoft Ads or Bing Ads question, such as "how is Bing doing", "Microsoft Ads search terms", "Bing vs Google CPA".'
-argument-hint: "[account or question, optional]"
 ---
 
 # Microsoft Advertising

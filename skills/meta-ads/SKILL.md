@@ -1,7 +1,6 @@
 ---
 name: meta-ads
 description: 'Meta Ads (Facebook and Instagram ads) on Whatagraph: the right field for leads and purchases, attribution windows, reach and frequency, placements, ad sets and ads, creative fatigue and quality rankings. Use for any Facebook or Instagram ads question, such as "how is Meta doing", "cost per lead on Facebook", "why do Meta and GA4 disagree", "frequency too high", "which placement works".'
-argument-hint: "[account or question, optional]"
 ---
 
 # Meta Ads
